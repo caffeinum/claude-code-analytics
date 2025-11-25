@@ -1,0 +1,40 @@
+{
+  "name": "claude-code-analytics",
+  "version": "0.1.0",
+  "description": "local observability for claude code sessions - like context company but for your terminal",
+  "module": "src/index.ts",
+  "type": "module",
+  "bin": {
+    "claude-analytics": "./bin/cli.js"
+  },
+  "scripts": {
+    "dev": "bun run src/index.ts",
+    "build": "bun build src/index.ts --outdir dist --target bun",
+    "prepublishOnly": "bun run build"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "src"
+  ],
+  "keywords": [
+    "claude",
+    "analytics",
+    "observability",
+    "ai",
+    "llm",
+    "cli"
+  ],
+  "author": "aleks",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/caffeinum/claude-code-analytics"
+  }
+}
