@@ -1268,7 +1268,7 @@ function parseArgs(): CliOptions {
       console.log(`
 claude-code-analytics - local observability for claude code
 
-usage: claude-analytics [options]
+usage: ccusage [options]
 
 options:
   -o, --output <path>  output file path (default: ~/.claude/analytics-report.html)
@@ -1277,9 +1277,9 @@ options:
   -h, --help           show this help message
 
 examples:
-  claude-analytics                    # generate report and open in browser
-  claude-analytics -o report.html     # save to custom path
-  claude-analytics --json             # output raw data as json
+  ccusage                    # generate report and open in browser
+  ccusage -o report.html     # save to custom path
+  ccusage --json             # output raw data as json
 `);
       process.exit(0);
     }

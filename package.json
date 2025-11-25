@@ -1,11 +1,11 @@
 {
-  "name": "claude-code-analytics",
+  "name": "ccusage",
   "version": "0.1.0",
   "description": "local observability for claude code sessions - like context company but for your terminal",
   "module": "src/index.ts",
   "type": "module",
   "bin": {
-    "claude-analytics": "./bin/cli.js"
+    "ccusage": "./bin/cli.js"
   },
   "scripts": {
     "dev": "bun run src/index.ts",
